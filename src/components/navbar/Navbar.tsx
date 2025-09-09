@@ -9,25 +9,22 @@ function NavBar() {
           <ul className="flex gap-6">
             <li>
               <Link
-                to="/"
-                className="hover:text-orange-200 transition-colors duration-300"
-              >
+                to="/" 
+                className="hover:text-orange-200 transition-colors duration-300">
                 Home
               </Link>
             </li>
             <li>
               <Link
                 to="/produtos"
-                className="hover:text-orange-200 transition-colors duration-300"
-              >
-                Produtos
+                className="hover:text-orange-200 transition-colors duration-300" > 
+                 Produtos
               </Link>
             </li>
             <li>
               <Link
                 to="/categorias"
-                className="hover:text-orange-200 transition-colors duration-300"
-              >
+                className="hover:text-orange-200 transition-colors duration-300">
                 Categorias
               </Link>
             </li>

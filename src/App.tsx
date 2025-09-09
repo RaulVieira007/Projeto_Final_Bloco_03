@@ -3,7 +3,7 @@ import Navbar from "./components/navbar/Navbar";
 import Footer from "./components/footer/Footer";
 import Home from "./pages/home/Home";
 import ListaProduto from "./components/produto/listaproduto/ListaProduto";
-import CardProduto from "./components/produto/cardproduto/CardProduto";
+
 
 function App() {
   return (
