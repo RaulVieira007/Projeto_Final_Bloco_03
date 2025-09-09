@@ -1,10 +1,10 @@
-
-import type { Categoria } from "./Categoria";
+import type { Categoria } from "./Categorias";
 
 export interface Produto {
-    descricao: string;
-    id: number;
-    nome: string;
-    preco: number;
-    categoria?: Categoria;
+  id: number;
+  nome: string;
+  preco: number;
+  validade: string; 
+  quantidade: number;
+  categoria: Categoria; 
 }

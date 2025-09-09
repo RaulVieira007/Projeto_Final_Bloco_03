@@ -1,23 +1,24 @@
-import { Routes, Route } from "react-router-dom";
-import Navbar from "./components/navbar/Navbar";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Footer from "./components/footer/Footer";
+import NavBar from "./components/navbar/Navbar";
 import Home from "./pages/home/Home";
-import ListaProduto from "./components/produto/listaproduto/ListaProduto";
+import Categorias from "./pages/categoria/Categorias";
+import ListaProdutos from "./components/produtos/ListaProdutos";
 
 
 function App() {
   return (
-    <div className="flex flex-col min-h-screen">
-      <Navbar />
-      <main className="flex-grow p-4">
+    <Router>
+      <NavBar />
+      <div className="min-h-screen p-4">
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/produtos" element={<ListaProduto />} />
-          <Route path="/categorias" element={<h2>Lista de Categorias 📦</h2>} />
+          <Route path="/produtos" element={<ListaProdutos/>} />
+          <Route path="/categorias" element={<Categorias />} />
         </Routes>
-      </main>
+      </div>
       <Footer />
-    </div>
+    </Router>
   );
 }
 
